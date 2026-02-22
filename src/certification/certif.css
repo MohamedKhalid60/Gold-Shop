@@ -1,0 +1,87 @@
+.profile-page2 {
+  background: #f3f4f7;
+  direction: rtl;
+  font-family: "Tajawal", sans-serif;
+}
+
+.profile-page2 .custom-card {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.profile-page2 .section-title {
+  color: #6f42c1;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.info-row2 {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.bank-box2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9fc;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.info-box2 {
+  background: #f8f9fc;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* دائرة التقييم */
+.progress-circle {
+  width: 120px;
+  height: 120px;
+  margin: auto;
+  border-radius: 50%;
+  background: conic-gradient(#a77bf7 95%, #e9ecef 0%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #24163c;
+  font-size: 20px;
+}
+.bttn {
+  background-color: #47ff72d0 !important;
+  border: none !important;
+  padding: 5px 40px !important;
+  border-radius: 50px !important;
+  box-shadow: 1px 1px 5px 5px rgba(99, 255, 71, 0.88) !important;
+  font-size: 20px !important;
+}
+
+.custom-footer2 .custom-footer1 {
+  background-color: #f1f1f1;
+  border-radius: 16px;
+  padding: 40px 20px;
+}
+
+.custom-footer2 .footer-links a {
+  color: #6f42c1;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 600;
+}
+
+.custom-footer2 .footer-links a:hover {
+  text-decoration: underline;
+}
+
+.custom-footer2 .footer-text {
+  margin-top: 20px;
+  color: #777;
+  font-size: 14px;
+}

@@ -1,0 +1,81 @@
+/* Profile.css */
+
+/* Wrapper */
+.dashboard-wrapper1 {
+  background: #0c0c12 !important;
+  min-height: 100vh;
+  color: #fff;
+  padding-bottom: 50px;
+}
+
+/* Card Style */
+.card-box {
+  background: linear-gradient(145deg, #111111, #1a1a1f);
+  border: 1px solid rgba(255, 193, 7, 0.2);
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255, 193, 7, 0.05);
+}
+
+/* Gold Text & Icons */
+.gold-text {
+  color: #d4af37;
+}
+
+.icon-gold {
+  color: #d4af37;
+  font-size: 22px;
+}
+
+/* Avatar */
+.avatar-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #d4af37, #b8962e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 22px;
+  color: #000;
+}
+
+/* Badges */
+.badge-gold {
+  background: rgba(212, 175, 55, 0.15);
+  color: #d4af37;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* Info Box */
+.info-box {
+  background: #14141b;
+  border: 1px solid rgba(255, 193, 7, 0.15);
+  padding: 12px 15px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.info-box svg {
+  color: #d4af37;
+}
+
+/* Logout Button */
+.logout-btn {
+  background: linear-gradient(135deg, #d4af37, #b8962e);
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: bold;
+  color: #000;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  transform: scale(1.03);
+}

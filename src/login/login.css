@@ -1,0 +1,56 @@
+/* Login.css */
+
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0c0c12;
+  color: #fff;
+  padding: 20px;
+}
+
+.login-card {
+  background: linear-gradient(145deg, #111111, #1a1a1f);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(212, 175, 55, 0.05);
+  max-width: 400px;
+  width: 100%;
+}
+
+.gold-text {
+  color: #d4af37;
+}
+
+.form-label {
+  color: #d4af37;
+}
+
+.form-control {
+  background: #14141b;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  color: #fff;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.form-control:focus {
+  border-color: #d4af37;
+  box-shadow: 0 0 5px rgba(212, 175, 55, 0.5);
+  outline: none;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #d4af37, #b8962e);
+  border: none;
+  color: #000;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.btn-gold:hover {
+  transform: scale(1.03);
+}

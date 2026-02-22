@@ -1,0 +1,215 @@
+.gold-section {
+  background-color: #000 !important;
+  direction: rtl !important;
+  font-family: "arabic typesetting", serif;
+}
+.scroll-container {
+  overflow-x: auto;
+  gap: 20px;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+}
+
+/* نخفي شكل الاسكرول الافتراضي */
+.scroll-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.scroll-container::-webkit-scrollbar-thumb {
+  background: gold;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* حجم الكارت */
+.product-wrapper {
+  min-width: 280px;
+  flex: 0 0 auto;
+  /* height: 220px; */
+}
+
+/* Title */
+.section-title {
+  color: rgb(255, 255, 255);
+  border-right: 4px solid gold;
+  border-bottom: 1px solid gold;
+  padding-right: 10px;
+  font-size: 32px;
+}
+
+/* View All Button */
+.view-all-btn {
+  border: 1px solid gold;
+  color: gold;
+  background: transparent;
+  border-radius: 25px;
+  padding: 1px 40px !important;
+  font-size: 26px !important;
+}
+
+.view-all-btn:hover,
+.btn:hover {
+  background-color: rgb(255, 255, 255) !important;
+  color: gold !important;
+}
+
+/* Card */
+.gold-card {
+  background-color: #0d0d0d;
+  border: 1px solid gold;
+  /* height: 50vh; */
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.gold-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+/* Image */
+.gold-img {
+  width: 180px;
+  border: 1px solid gold !important;
+  border-radius: 15px;
+}
+
+/* Title */
+.gold-title {
+  color: gold;
+  font-size: 18px;
+}
+
+/* Price */
+.price {
+  font-size: 20px;
+}
+
+.currency {
+  color: gold;
+  font-weight: bold;
+}
+
+.amount {
+  color: #fff;
+  font-size: 22px;
+}
+
+/* Buy Button */
+.buy-btn {
+  background-color: gold;
+  color: black;
+  border-radius: 25px;
+  padding: 1px 40px !important;
+  font-weight: bold;
+  font-size: 24px !important;
+}
+
+.buy-btn:hover {
+  background-color: #ffce2d;
+}
+
+/* Heart Icon */
+.heart-icon {
+  background: #333;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  cursor: pointer;
+}
+
+.heart-icon:hover {
+  background: gold;
+  color: black;
+}
+.heart-icon:hover {
+  background: gold;
+  color: black;
+}
+.scroll-container {
+  overflow-x: auto;
+  gap: 20px;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+}
+
+.scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+.product-wrapper {
+  min-width: 80px;
+  flex: 0 0 auto;
+}
+
+/* Scroll Buttons */
+.scroll-btn {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  background: gold;
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.scroll-btn:hover {
+  background: #d4af37;
+}
+
+.scroll-btn.left {
+  left: -70px;
+}
+
+.scroll-btn.right {
+  right: -70px;
+}
+
+/* للشاشات المتوسطة (تابلت) */
+@media (max-width: 1024px) {
+  .scroll-btn.left {
+    left: 5px; /* تقريباً قربهم للحدود */
+  }
+  .scroll-btn.right {
+    right: 25px !important;
+  }
+  .scroll-btn {
+    width: 35px;
+    height: 35px;
+  }
+}
+.gold-section .container {
+  margin: 0 auto !important;
+}
+
+/* للشاشات الصغيرة (موبايل) */
+@media (max-width: 768px) {
+  .scroll-btn.left {
+    left: 5px !important; /* تقريباً قربهم للحدود */
+  }
+  .scroll-btn.right {
+    right: 5px !important;
+  }
+  .scroll-btn {
+    width: 35px;
+    height: 35px;
+  }
+  .scroll-container {
+    justify-content: start !important;
+  }
+  .section-title {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,59 @@
+.home-bg {
+  position: relative;
+  background-image: url("../assets/img/homepic.gif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  font-family: "arabic typesetting", serif;
+}
+
+/* Overlay عشان الكلام يبان */
+.home-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* نخلي المحتوى فوق الطبقة الغامقة */
+.home-bg .container-fluid {
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+.home-bg h1 {
+  font-size: 3rem;
+}
+.home-bg h2 {
+  font-size: 2rem;
+  color: gold;
+}
+
+/* للشاشات المتوسطة (تابلت) */
+@media (max-width: 1024px) {
+  .scroll-btn.left {
+    left: -30px; /* قلل المسافة للتابلت */
+  }
+  .scroll-btn.right {
+    right: -30px;
+  }
+}
+
+/* للشاشات الصغيرة (موبايل) */
+@media (max-width: 768px) {
+  .gold-section .view-all-btn {
+    font-size: 20px !important;
+    padding: 0 10px !important;
+  }
+  .home-bg h1 {
+    font-size: 1.5rem;
+  }
+
+  .text-home {
+    height: 30vh !important;
+  }
+  .home-bg {
+    min-height: 50vh !important;
+  }
+}

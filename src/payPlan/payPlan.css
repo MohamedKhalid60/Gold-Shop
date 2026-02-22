@@ -1,0 +1,97 @@
+.install-wrapper {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: end;
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+  border-radius: 12px;
+  padding: 20px;
+  /* margin: 20px 0; */
+  /* margin-top: 10px; */
+}
+.plans img {
+  width: 120px;
+  text-align: right;
+}
+.plans {
+  text-align: right;
+  margin: auto;
+}
+.plans h2 {
+  padding-bottom: 5px;
+}
+.plans p {
+  padding-bottom: 5px;
+  font-size: 12px;
+}
+.plan-card h5 {
+  font-size: 14px;
+  color: #6b46c1;
+}
+.install-wrapper img {
+  text-align: center !important;
+}
+.plan-card {
+  background: #f8f8f8;
+  border-radius: 12px;
+  padding: 20px;
+  /* margin: 20px 0; */
+}
+.plan-card h3 {
+  text-align: right;
+  font-size: 18px;
+}
+
+.installment {
+  background: #ececec;
+  padding: 10px;
+  border-radius: 8px;
+  border: none !important;
+}
+
+.details-toggle {
+  color: #5fc146;
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+.plan-details {
+  text-align: right;
+  background: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.months-options {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.month {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background: #fff !important;
+}
+
+.month.active {
+  background: #6b46c1 !important ;
+  color: #fff;
+  border-color: #6b46c1;
+}
+
+.continue-btn {
+  width: 100%;
+  padding: 12px;
+  background: #000 !important;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  margin-top: 20px;
+  cursor: pointer;
+}

@@ -1,0 +1,89 @@
+.verify-wrapper {
+  min-height: 100vh;
+  background: #f6f6f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: right !important;
+}
+.verify-btn {
+  background-color: #000 !important;
+}
+
+.verify-card {
+  background: #fff;
+  width: 380px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  text-align: right !important;
+}
+
+.phone-box {
+  background: #f1f1f1;
+  padding: 10px;
+  border-radius: 12px;
+  margin: 20px 0;
+  position: relative;
+}
+
+.phone-box small {
+  display: block;
+  color: #6c63ff;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.info-text {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.otp-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.otp-container input {
+  width: 25px;
+  height: 30px;
+  text-align: center;
+  font-size: 18px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  transition: 0.2s;
+}
+
+.otp-container input:focus {
+  border-color: #8a5cf6;
+  outline: none;
+}
+
+.resend {
+  font-size: 13px;
+  color: #999;
+  margin-bottom: 20px;
+}
+
+.terms {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.verify-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #000;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}

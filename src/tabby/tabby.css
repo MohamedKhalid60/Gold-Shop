@@ -1,0 +1,68 @@
+.tabby-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #fff;
+  padding: 20px;
+}
+
+.tabby-container {
+  max-width: 500px;
+  width: 100%;
+  text-align: right;
+}
+
+.tabby-image img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 50px;
+}
+
+.tabby-text h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.tabby-text p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.tabby-input {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  border: 1px solid #e4e4e4;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.tabby-input .country-code {
+  background-color: #e1e1e1;
+  padding: 10px 12px;
+  font-weight: bold;
+}
+
+.tabby-input input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.tabby-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #090909 !important;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.tabby-btn:hover {
+  background-color: #7b6ee0;
+}

@@ -1,0 +1,13 @@
+nav {
+  background-color: #0f0f0f;
+  color: #ffc300;
+  font-family: "Arabic Typesetting", sans-serif;
+}
+[type="button"]:not(:disabled),
+[type="reset"]:not(:disabled),
+[type="submit"]:not(:disabled),
+button:not(:disabled) {
+  cursor: pointer;
+
+  background: gold;
+}

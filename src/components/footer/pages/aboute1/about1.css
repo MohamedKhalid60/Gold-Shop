@@ -1,0 +1,38 @@
+.whoAre,
+.whoAre .card {
+  background-color: black;
+  color: wheat;
+}
+.whoAre .btn {
+  background-color: gold;
+  color: black;
+  padding: 10px 20px;
+}
+.whoAre .card {
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  color: wheat;
+  background-color: rgba(0, 0, 0, 0.709);
+}
+.whoAre .scroll-container {
+  display: flex;
+  flex-wrap: wrap; /* يسمح للعناصر بالانتقال لسطر جديد */
+  gap: 5px; /* مسافة بين العناصر */
+  justify-content: start; /* يبقوا على الشمال */
+}
+.whoAre .product-wrapper {
+  flex: 0 0 60px; /* حجم صغير لكل بطاقة */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-width: 80px;
+}
+.gold-card {
+  padding: 5px;
+  text-align: center;
+}
+
+.gold-img {
+  width: 40px; /* حجم الصورة أصغر */
+  height: auto;
+}

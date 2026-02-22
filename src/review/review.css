@@ -1,0 +1,82 @@
+.review-section,
+.comments-section {
+  background-color: hsl(0, 0%, 0%) !important;
+  direction: rtl;
+  color: gold !important;
+  font-size: 32px;
+  font-family: "arabic typesetting", serif;
+}
+
+.section-title {
+  color: gold;
+  border-right: 4px solid gold;
+  padding-right: 10px;
+  display: inline-block;
+}
+
+.comment-card {
+  background-color: #0d0d0d !important;
+}
+.review-card {
+  background-color: #0d0d0d !important;
+  border: 1px solid gold;
+  border-radius: 20px;
+  max-width: 100%;
+}
+
+.custom-textarea {
+  background-color: #111;
+  color: white;
+  border: 1px solid gold;
+  border-radius: 10px;
+}
+
+.custom-textarea:focus {
+  background-color: #111;
+  color: white;
+  border-color: gold;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+}
+
+.star {
+  transition: 0.3s;
+}
+
+.star:hover {
+  transform: scale(1.2);
+}
+
+.submit-btn {
+  background-color: gold;
+  color: black;
+  border-radius: 25px;
+  padding: 8px 30px;
+  font-weight: bold;
+  font-size: 28px;
+}
+
+.submit-btn:hover {
+  background-color: #d4af37;
+}
+.review-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.submit-btn {
+  background-color: #ffc107;
+  color: #000;
+  padding: 8px 25px;
+  border: none;
+  border-radius: 5px;
+}
+
+.comment-card {
+  background-color: #f8f9fa;
+  border-left: 4px solid #ffc107;
+}
+
+.comment-card {
+  background-color: #000000;
+}

@@ -1,0 +1,225 @@
+.payes-wrapper {
+  background: #f5f5f5;
+  min-height: 100vh;
+  padding-bottom: 100px;
+  text-align: end;
+}
+.installments-box {
+  background: #f8f8f8;
+  border-radius: 14px;
+  padding: 20px;
+  border: 1px solid #e5e5e5;
+}
+
+.accept-text {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.installment-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+  /* cursor: pointer; */
+  transition: 0.2s ease;
+  background: #fff;
+}
+
+.active-row {
+  border: 2px solid #ffffff;
+}
+
+.price {
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.radio-circle {
+  width: 22px;
+  height: 22px;
+  border: 2px solid #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.inner-circle {
+  width: 10px;
+  height: 10px;
+  background: #000;
+  border-radius: 50%;
+}
+
+.total-text {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.tamara-style {
+  background: #fafafa;
+}
+
+.tamara-features .feature {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.tamara-features i {
+  color: #6c63ff;
+}
+.payes-card .text-copon {
+  color: red;
+  font-size: 10px;
+}
+.payes-card h6 {
+  font-size: 12px;
+  color: #4b4949;
+}
+.payes-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px 25px;
+  max-width: 600px;
+  text-align: end;
+  margin: auto;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+.payes-header h5 {
+  margin: 0;
+  font-weight: bold;
+}
+
+.payes-logo {
+  width: 60px;
+  height: auto;
+}
+
+.total-section {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.total-price {
+  font-size: 22px;
+  color: #000;
+}
+
+.coupon-section {
+  display: flex;
+  gap: 2px;
+}
+
+.coupon-section input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #000000;
+}
+
+.btn-apply {
+  background: #000 !important;
+  color: #fff;
+  border: none;
+  padding: 8px 20px !important;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.payment-methods span {
+  font-weight: bold;
+}
+
+.methods .method {
+  border: 1px solid #000000;
+  border-radius: 8px;
+  padding: 10px 15px;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+}
+
+.methods .active {
+  border-color: #000;
+  background: linear-gradient(90deg, #000000, #fffffd);
+  color: #000;
+}
+.methods .method img {
+  width: 100px;
+  height: 25px !important;
+}
+.installments,
+.payment-info {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 10px 15px;
+  margin-top: 10px;
+}
+
+.installment {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.installment-total {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.payment-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.payment-info li {
+  margin-bottom: 5px;
+}
+
+.btn-confirm {
+  background: #000 !important;
+  color: #fff;
+  padding: 12px;
+  font-weight: bold;
+  border-radius: 12px;
+  border: none;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+/* للشاشات المتوسطة (تابلت) */
+@media (max-width: 1024px) {
+  .scroll-btn.left {
+    left: -30px; /* قلل المسافة للتابلت */
+  }
+  .scroll-btn.right {
+    right: -30px;
+  }
+}
+
+/* للشاشات الصغيرة (موبايل) */
+@media (max-width: 768px) {
+  .coupon-section input {
+    padding: 0 !important;
+  }
+  .btn-apply {
+    font-size: 20px !important;
+    padding: 0 10px !important;
+  }
+  .tamara-features {
+    font-size: 13px;
+  }
+  .tamara-features svg {
+    width: 12px;
+  }
+}

@@ -1,0 +1,101 @@
+.custom-footer {
+  background-color: #000;
+  color: white;
+  direction: rtl;
+  border-top: 1px solid gold;
+  font-family: "arabic typesetting", serif;
+}
+.custom-footer .row a {
+  font-size: 18px !important;
+}
+/* Titles */
+.footer-title {
+  color: gold;
+  border-right: 4px solid gold;
+  padding-right: 8px;
+  margin-bottom: 15px;
+  font-size: 32px;
+}
+
+/* List */
+.footer-list li {
+  margin-bottom: 8px;
+  color: #ccc;
+}
+
+/* WhatsApp Box */
+.whatsapp-box,
+.quick-link {
+  border: 1px solid gold;
+  border-radius: 30px;
+  padding: 8px 15px;
+  background-color: #111;
+  transition: 0.3s;
+}
+
+.whatsapp-box:hover,
+.quick-link:hover {
+  background-color: gold;
+  color: black;
+}
+
+.whatsapp-icon {
+  color: #25d366;
+  font-size: 18px;
+}
+
+/* Info Boxes */
+.info-box {
+  border: 1px solid gold;
+  border-radius: 15px;
+  padding: 10px;
+  background-color: #111;
+}
+
+/* Bottom */
+.footer-bottom {
+  border-top: 1px solid gold;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* Icons Bar */
+.footer-icons {
+  border-top: 1px solid gold;
+}
+
+.bottom-icon {
+  color: gold;
+  font-size: 32px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.bottom-icon:hover {
+  color: white;
+}
+footer a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 28px;
+}
+.quick-link {
+  color: #ffffff;
+  transition: 0.3s;
+}
+
+.quick-link:hover {
+  color: #c59d5f; /* لون ذهبي مثلا */
+  transform: translateX(-5px);
+}
+@media (max-width: 768px) {
+  .info-box a {
+    font-size: 14px !important;
+  }
+  .info-box img {
+    width: 30px !important;
+  }
+  .custom-footer .row a {
+    font-size: 18px !important;
+  }
+}
