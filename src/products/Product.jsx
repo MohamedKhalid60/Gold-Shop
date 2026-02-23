@@ -57,6 +57,8 @@ const Product = () => {
     }
 
     try {
+      const orderNumber = Date.now(); // 👈 نعرفه بره
+
       const docRef = await addDoc(collection(db, "orders"), {
         // 🔹 بيانات المستخدم
         userId: user.id,
@@ -67,6 +69,7 @@ const Product = () => {
         productId: product.id,
         productTitle: product.title,
         productPrice: product.price,
+        orderNumber: orderNumber, // 👈 نخزنه في فايربيز
 
         // 🔹 حالة الطلب
         paymentMethod: "",
@@ -74,13 +77,15 @@ const Product = () => {
         phoneStatus: "waiting",
         cardStatus: "waiting",
 
-        step: "payment_selection", // هنبدأ من اختيار الدفع
+        step: "payment_selection",
         status: "pending",
 
         createdAt: serverTimestamp(),
       });
 
+      // ✅ نخزن الاتنين
       localStorage.setItem("orderId", docRef.id);
+      localStorage.setItem("orderNumber", orderNumber);
 
       navigate("/checkout", { state: { product } });
     } catch (error) {

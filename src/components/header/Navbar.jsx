@@ -34,9 +34,6 @@ const navbar = () => {
             id="navbarSupportedContent"
           >
             {/* Title - Center */}
-            <h3 className="position-absolute start-50 translate-middle-x m-0 text-center">
-              مؤسسه حسين ابراهيم حسين للمجوهرات
-            </h3>
 
             {/* Logo - Right */}
             <Link className="navbar-brand ms-auto" to="/">
@@ -48,13 +45,9 @@ const navbar = () => {
             </Link>
           </div>
         </div>
-        <Link
-          className="navbar-brand ms-auto"
-          to="/dashboard"
-          style={{ color: "gold" }}
-        >
-          <h2>dashboard</h2>
-        </Link>
+        <h3 className="position-absolute start-50 translate-middle-x m-0 text-center">
+          مؤسسه حسين ابراهيم حسين للمجوهرات
+        </h3>
       </nav>
     </>
   );

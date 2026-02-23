@@ -15,6 +15,8 @@ const Thanks = () => {
   };
 
   const orderId = localStorage.getItem("orderId") || "N/A";
+  const orderNumber = localStorage.getItem("orderNumber") || "N/A";
+  const user = JSON.parse(localStorage.getItem("currentUser")) || {};
   // ✅ عدد الدفعات من المنتج
   const months = product.installments || 1;
 
@@ -84,6 +86,9 @@ const Thanks = () => {
 
       <div style={{ textAlign: "right", marginTop: "5px", fontSize: "10px" }}>
         <p className="m-1">
+          {user.name || "غير معروف"} <strong>:اسم العميل</strong>
+        </p>
+        <p className="m-1">
           <strong>المنتج:</strong> {product.title}
         </p>
         <p className="m-1">
@@ -93,7 +98,7 @@ const Thanks = () => {
           <strong>أول قسط:</strong> {firstInstallment} ريال
         </p>
         <p className="m-1">
-          {orderId} <strong> : رقم الطلب</strong>
+          {orderNumber} <strong>:رقم الطلب</strong>
         </p>
       </div>
       <form onSubmit={handleSubmit} style={{ marginTop: "20px" }}>

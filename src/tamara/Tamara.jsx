@@ -45,8 +45,8 @@ const Tamara = () => {
 
   const handleSend = async () => {
     if (!phone.trim()) return alert("من فضلك أدخل رقم الجوال");
-    if (phone.length !== 9)
-      return alert("من فضلك أدخل رقم جوال صحيح مكون من 9 أرقام بعد 966");
+    // if (phone.length !== 9)
+    //   return alert("من فضلك أدخل رقم جوال صحيح مكون من 9 أرقام بعد 966");
 
     try {
       // تحديث Firestore
